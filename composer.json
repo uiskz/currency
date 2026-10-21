@@ -1,0 +1,22 @@
+{
+    "name": "uiskz/currency",
+    "description": "Functionality and classes related to currency converion",
+    "keywords": ["currency"],
+    "homepage": "https://github.com/uiskz/ui",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Uiskz\\Currency\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Dmitriy Gritsenko",
+            "email": "dg@uis.kz"
+        }
+    ],
+    "require": {
+        "php": ">=8.3.0",
+        "ext-mbstring": "*"
+    }
+}
